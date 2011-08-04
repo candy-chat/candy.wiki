@@ -1,1 +1,5 @@
-Welcome to the candy wiki!
+## Welcome to the official Candy wiki
+
+_Visit the project page to get more information: [amiadogroup.github.com/candy](http://amiadogroup.github.com/candy/)_
+
+* [Installing a Jabber server](https://github.com/amiadogroup/candy/wiki/Installing-a-Jabber-server)
