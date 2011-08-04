@@ -31,5 +31,11 @@ Follow the instructions in the official [[Ejabberd installation guide|http://www
 1. Enable mod_http_bind - [[Instructions|http://www.process-one.net/docs/ejabberd/guide_en.html#htoc44]]
   * Example configuration of HTTP-Bind: `{5280, ejabberd_http, [ http_poll, http_bind, web_admin ]}`
 
+## Prosody
+First [[download Prosody|http://prosody.im/download]] and follow the [[installation instructions|http://prosody.im/doc/install]] for your platform.
+
+### Configuration
+To configure BOSH support take a look at Prosody's documentation for [[setting up BOSH|http://prosody.im/doc/setting_up_bosh]] which covers configuring Prosody and setting up a proxy (e.g. Apache, lighttpd or nginx) or CORS for cross-domain support.
+
 ## Other Jabber servers
 There are [plenty of other Jabber servers](http://xmpp.org/xmpp-software/servers/) out there. Refer to their manual for more information.
