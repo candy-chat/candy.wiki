@@ -14,3 +14,13 @@
 		proxy_buffering off;
 		tcp_nodelay on;
 	}
+
+## lighttpd
+
+	proxy.server = (
+		"http-bind/" =>
+			( (
+				"host" => "127.0.0.1",
+				"port" => 5280
+			) )
+	)
