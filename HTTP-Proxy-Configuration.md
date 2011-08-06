@@ -7,6 +7,9 @@
 	RewriteEngine On
 	RewriteRule http-bind/ http://yourhost.com:5280/http-bind/ [P]
 
+**Requirements:** mod_rewrite, mod_proxy, mod_proxy_http
+**Documentation:** http://httpd.apache.org/docs/2.2/rewrite/flags.html#flag_p
+
 ## nginx
 
 	location /http-bind/ {
@@ -14,6 +17,9 @@
 		proxy_buffering off;
 		tcp_nodelay on;
 	}
+
+* **Requirements:** http_proxy_module
+* **Documentation:** http://wiki.nginx.org/HttpProxyModule
 
 ## lighttpd
 
@@ -24,3 +30,6 @@
 				"port" => 5280
 			) )
 	)
+
+* **Requirements:** mod_proxy
+* **Documentation:** http://redmine.lighttpd.net/wiki/1/Docs:ModProxy
