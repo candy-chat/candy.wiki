@@ -7,8 +7,8 @@
 	RewriteEngine On
 	RewriteRule http-bind/ http://yourhost.com:5280/http-bind/ [P]
 
-**Requirements:** mod_rewrite, mod_proxy, mod_proxy_http
-**Documentation:** http://httpd.apache.org/docs/2.2/rewrite/flags.html#flag_p
+* **Requirements:** mod_rewrite, mod_proxy, mod_proxy_http
+* **Documentation:** http://httpd.apache.org/docs/2.2/rewrite/flags.html#flag_p
 
 ## nginx
 
