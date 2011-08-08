@@ -30,6 +30,17 @@ Follow the instructions in the official [[Ejabberd installation guide|http://www
 ### Configuration
 1. Enable mod_http_bind - [[Instructions|http://www.process-one.net/docs/ejabberd/guide_en.html#htoc44]]
   * Example configuration of HTTP-Bind: `{5280, ejabberd_http, [ http_poll, http_bind, web_admin ]}`
+  * Alternatively, you can add to ejabberd.cfg the following line (marked with %):
+<pre><code>{modules,
+    [
+        {mod_http_bind, []}, % <-- only this line is added
+</code></pre>
+2. Fully activate the multi user chat (MUC):
+<pre><code>  {mod_muc,      [
+                  {host, "conference.@HOST@"}, % <-- uncomment this line and make sure conference.myhost.com 
+                                               %     is available in your /etc/hosts and DNS entries
+</code></pre>
+2. Make sure you have a room created (room@myhost.com) with a user using a desktop client like Pidgin; and define the `autojoin: ['room@myhost.com']` option in Javascript.
 
 ## Prosody
 First [[download Prosody|http://prosody.im/download]] and follow the [[installation instructions|http://prosody.im/doc/install]] for your platform.
