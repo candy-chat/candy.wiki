@@ -1,0 +1,15 @@
+# Candy in the media
+
+## Blogs / Magazines / Feeds / Bookmarks
+* [Hacker News](http://news.ycombinator.com/item?id=2845368)
+* [Delicious](http://www.delicious.com/url/a6fc8f8dfcc9b3cdd57a373784f2842b)
+* [Forrst](http://forrst.com/posts/Candy_a_JavaScript_based_multi_user_chat_clien-IKD)
+* [WebResourcesDepot](http://www.webresourcesdepot.com/javascript-powered-multi-user-chat-candy/)
+* [WebAppers](http://www.webappers.com/2011/08/05/highly-customizable-multi-user-chat-client-in-javascript/)
+* [Blogupstairs](http://blogupstairs.com/free-multi-user-javascript-chat-client-candy/)
+* [Greepit](http://www.greepit.com/2011/08/open-source-multi-user-javascript-chat-client-for-jabber-candy/)
+* [SmashZine](http://smashzine.com/2011/08/05/candy-javascript-based-multi-user-chat-client/)
+* [JavaScript Magazine](http://jsmag.com/blog/2011/08/news-roundup-candy-chosen-git-js-javascript-intents-ecmascript-6/)
+
+## Podcasts
+* [JsMag News Roundup (August 6th, 2011)](http://davidbcalhoun.com/b/2011-08-06-jsmag-news-roundup.mp3)
