@@ -33,3 +33,6 @@
 
 * **Requirements:** mod_proxy
 * **Documentation:** http://redmine.lighttpd.net/wiki/1/Docs:ModProxy
+
+## IIS
+_You know how to do it in IIS? Please update the Page, we would appreciate that_
