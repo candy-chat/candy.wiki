@@ -40,7 +40,7 @@ Follow the instructions in the official [[Ejabberd installation guide|http://www
                   {host, "conference.@HOST@"}, % <-- uncomment this line and make sure conference.myhost.com 
                                                %     is available in your /etc/hosts and DNS entries
 </code></pre>
-2. Make sure you have a room created (room@myhost.com) with a user using a desktop client like Pidgin; and define the `autojoin: ['room@myhost.com']` option in Javascript.
+2. Create a room (`room@conference.yourhost.com`) using a desktop client like Pidgin or with ejabberdctl. Don't forget to pass `autojoin: ['room@conference.yourhost.com']` to `Candy.init()`.
 
 ## Prosody
 First [[download Prosody|http://prosody.im/download]] and follow the [[installation instructions|http://prosody.im/doc/install]] for your platform.
