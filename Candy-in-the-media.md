@@ -2,8 +2,9 @@
 
 ## Blogs / Magazines / Feeds / Bookmarks
 * [Hacker News](http://news.ycombinator.com/item?id=2845368)
-* [Delicious](http://www.delicious.com/url/a6fc8f8dfcc9b3cdd57a373784f2842b)
 * [Forrst](http://forrst.com/posts/Candy_a_JavaScript_based_multi_user_chat_clien-IKD)
+* [Ohloh](https://www.ohloh.net/p/candy)
+* [Delicious](http://www.delicious.com/url/a6fc8f8dfcc9b3cdd57a373784f2842b)
 * [Reddit](http://www.reddit.com/r/javascript/comments/j8q8j/candy_mdash_a_javascriptbased_multiuser_chat/)
 * [WebResourcesDepot](http://www.webresourcesdepot.com/javascript-powered-multi-user-chat-candy/)
 * [WebAppers](http://www.webappers.com/2011/08/05/highly-customizable-multi-user-chat-client-in-javascript/)
