@@ -14,6 +14,7 @@
 * [SmashZine](http://smashzine.com/2011/08/05/candy-javascript-based-multi-user-chat-client/)
 * [JavaScript Magazine](http://jsmag.com/blog/2011/08/news-roundup-candy-chosen-git-js-javascript-intents-ecmascript-6/)
 * [Scriptmafia](http://scriptmafia.org/chat/62813-candy-free-javascript-based-multi-user-chat-client.html)
+* [Softpedia](http://webscripts.softpedia.com/script/Chat-Scripts/Candy-70632.html)
 
 ## Podcasts
 * [JsMag News Roundup (August 6th, 2011)](http://davidbcalhoun.com/b/2011-08-06-jsmag-news-roundup.mp3)
