@@ -1,5 +1,3 @@
-# Candy in the media
-
 ## Blogs / Magazines / Feeds / Bookmarks
 * [Hacker News](http://news.ycombinator.com/item?id=2845368)
 * [Forrst](http://forrst.com/posts/Candy_a_JavaScript_based_multi_user_chat_clien-IKD)
