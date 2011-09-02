@@ -1,4 +1,4 @@
 # Frequently Asked Questions
 
 ## Candy shows only a blank screen
-Please make sure, that you autojoin at least one channel. Either via bookmarks (Openfire) or via the [autojoin property](http://amiadogroup.github.com/candy/#configuration) of `Candy.init()`.
+Make sure that you autojoin at least one room. Either automatically via bookmarks (not supported by ejabberd) or manually by passing a list of rooms with the [autojoin property](http://amiadogroup.github.com/candy/#configuration) to `Candy.init()`.
