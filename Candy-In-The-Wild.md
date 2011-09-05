@@ -1,6 +1,7 @@
 ___Please let us know if, why, where and how you're using Candy. Feel free to edit this page.___
 
 ## Candy as a plugin
+* [Candy on node.js](https://github.com/pstadler/candy-node)
 * [Woltlab Burning Board](http://www.easy-coding.de/blog/der-easy-coding-chat-vorgestellt_7856.html)
 
 ## Sites using Candy
