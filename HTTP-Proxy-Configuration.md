@@ -39,8 +39,7 @@
 Write a simple HTTP proxy for node.js. Check out [candy-node](https://github.com/pstadler/candy-node) for a complete solution.
 
 ```Javascript
-var fs = require('fs'),
-	http = require('http');
+var http = require('http');
 	
 http.createServer(function(request, response) {	
 
