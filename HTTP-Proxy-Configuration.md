@@ -73,4 +73,21 @@ http.createServer(function(request, response) {
 ```
 
 ## IIS
-_You know how to do it in IIS? Please update the Page, we would appreciate that_
+        Application Request Routing Cache ->
+1. enable proxy checked
+
+        URL Rewrite module -> 
+
+1. create blank inbound rule
+2. Name it.
+3. Requested URL drop: Matches the pattern selected
+4. Using drop: Regular expressions selected
+5. Pattern: http-bind/ (ignore case check checked)
+6. No conditions or server variables(unless you know what you doing)
+7. Action type: Rewrite
+8. Rewrite URL: http://yoursite:port/http-bind/
+
+p.s. When initiating Candy chat remember to use 'http://yoursite/http-bind/' for service, 
+
+* **Requirements:** iis 7 + Application Request Routing Cache + URL Rewrite module
+* **Documentation:** http://www.iis.net/download/URLRewrite
