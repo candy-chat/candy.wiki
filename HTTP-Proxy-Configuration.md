@@ -73,8 +73,7 @@ http.createServer(function(request, response) {
 ```
 
 ## IIS
-   * Application Request Routing Cache 
-         1. enable proxy checked
+   * Application Request Routing Cache -> enable proxy checked
 
    * URL Rewrite module 
 
