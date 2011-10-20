@@ -6,3 +6,4 @@ ___Please let us know if, why, where and how you're using Candy. Feel free to ed
 
 ## Sites using Candy
 * [Eagull.net](http://www.eagull.net/) intends to provide an easy way to create and use public chatrooms. The site is currently under heavy development with Candy ([fork](https://github.com/dragonsblaze/candy)) at its core.
+* [Nihongo no Benkyou chat](https://nnb.me/chat/). NNB is a site for beginners learning the Japanese language. Still under heavy development, but parts of the site like the chat, forum, and some of the tools and guides are already functional.
