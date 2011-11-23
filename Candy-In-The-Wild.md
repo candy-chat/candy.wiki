@@ -10,4 +10,6 @@ If you like to add your __screenshot__ please do it! Please also add __your gith
 * [Eagull.net](http://www.eagull.net/) intends to provide an easy way to create and use public chatrooms. The site is currently under heavy development with Candy ([fork](https://github.com/dragonsblaze/candy)) at its core.
 * [Nihongo no Benkyou chat](https://nnb.me/chat/). NNB is a site for beginners learning the Japanese language. Still under heavy development, but parts of the site like the chat, forum, and some of the tools and guides are already functional.
 * [fahrrad-wiki.org] (http://fahrrad-wiki.org) is a German-speaking bicycle wiki on which Candy is used as general chat for the wiki users.  
-* [blackcrusade.pl] (http://blackcrusade.pl/) - very custom implementation of Candy used in web-base MMORPG game, polish language only (for now).
+* [blackcrusade.pl] (http://blackcrusade.pl/) - very custom implementation of Candy used in web-base MMORPG game, polish language only (for now). The Rooster list with avatars is om the left, and a message form on the bottom. Feel free to ask abount the customization. [Trandel](https://github.com/Trandel)
+
+[![Candy at blackcrusade.pl](http://blackcrusade.com/candy_in_use_s.jpg)](http://blackcrusade.com/candy_in_use.jpg)
