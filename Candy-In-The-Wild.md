@@ -1,6 +1,6 @@
 ___Please let us know if, why, where and how you're using Candy. Feel free to edit this page.___
 
-If you like to add your ___screenshot___ please do it! Please also add ___your github username___ so people could ask you if they'd like to know something about your usecase.
+If you like to add your __screenshot__ please do it! Please also add __your github username__ so people could ask you if they'd like to know something about your usecase.
 
 ## Candy as a plugin
 * [Candy on node.js](https://github.com/pstadler/candy-node)
