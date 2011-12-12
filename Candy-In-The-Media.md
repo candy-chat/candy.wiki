@@ -4,6 +4,7 @@
 * [Ohloh](https://www.ohloh.net/p/candy)
 * [Delicious](http://www.delicious.com/url/a6fc8f8dfcc9b3cdd57a373784f2842b)
 * [Reddit](http://www.reddit.com/r/javascript/comments/j8q8j/candy_mdash_a_javascriptbased_multiuser_chat/)
+* [Sky Tech Geek](http://skytechgeek.com/2011/09/5-free-open-source-chat-applications-for-developers/)
 * [WebResourcesDepot](http://www.webresourcesdepot.com/javascript-powered-multi-user-chat-candy/)
 * [WebAppers](http://www.webappers.com/2011/08/05/highly-customizable-multi-user-chat-client-in-javascript/)
 * [decodering](http://decodering.com/post/8472157786/candy)
