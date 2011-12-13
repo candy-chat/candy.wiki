@@ -6,7 +6,7 @@ Metajack wrote a [pretty good blogpost](http://metajack.im/2009/12/14/fastest-xm
 
 PHP
 ====
-We released [a small library](https://github.com/amiadogroup/xmpp-prebind-php) for doing a prebind with PHP.
+We released [a small library](https://github.com/candy-chat/xmpp-prebind-php) for doing a prebind with PHP.
 Documentation is on the README there.
 
 Other languages
