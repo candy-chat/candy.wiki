@@ -8,7 +8,7 @@ Follow the instructions in the official [[Openfire installation guide|http://www
 2. Enable HTTP-Bind
   1. Go to *Server => Server Settings => HTTP Binding.*
   2. Set settings like on the screenshot:
-![Openfire HTTP Bind enabling](http://amiadogroup.github.com/candy/public/wiki/screenshots/openfire-enable-http-bind.png)
+![Openfire HTTP Bind enabling](http://candy-chat.github.com/candy/public/wiki/screenshots/openfire-enable-http-bind.png)
 3. Create a MUC room: (in Admin panel) *Group Chat => Room Administration => Create new room*
 4. Enable plugin *Client Control* to support autojoin (*Plugins => Available Plugins*)
   * Go to *Server => Client Management => Group Chat Bookmarks* and add a new bookmark for all Users with Auto-Join enabled.
@@ -21,7 +21,7 @@ Follow the instructions in the official [[Openfire installation guide|http://www
 * If you have problems with some users get disconnected often: Try using [[Punjab as the HTTP-Binding service|https://github.com/twonds/punjab]] and disable the integrated HTTP-Bind from Openfire
   * We use that and it works very well.
 * If you installed Client Control plugin and want to restrict the clients which are allowed to connect to *Candy*, got to *Server => Client Management => Permit Clients* and set the following setting:
-![Openfire Restrict clients](http://amiadogroup.github.com/candy/public/wiki/screenshots/openfire-restrict-clients.png)
+![Openfire Restrict clients](http://candy-chat.github.com/candy/public/wiki/screenshots/openfire-restrict-clients.png)
   * Note the "Candy" below "Add Other Client"
 
 ## Ejabberd
