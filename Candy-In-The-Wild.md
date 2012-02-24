@@ -10,6 +10,9 @@ ___Please let us know if, why, where and how you're using Candy. Feel free to ed
 [![Screenshot](https://lh5.googleusercontent.com/-Z1NRHpfISMc/Ts1WjGwj-BI/AAAAAAAAHbk/MKGxmR7HDUo/s480/eagull-screenshot.png)](http://s.eagull.net/firemoth)
 
 * [Nihongo no Benkyou chat](https://nnb.me/chat/). NNB is a site for beginners learning the Japanese language. Still under heavy development, but parts of the site like the chat, forum, and some of the tools and guides are already functional.
+
+[![Screenshot](http://i32.photobucket.com/albums/d12/phreadom/nnb-candy-chat7.png)](https://nnb.me/chat/)
+
 * [fahrrad-wiki.org] (http://fahrrad-wiki.org) is a German-speaking bicycle wiki on which Candy is used as general chat for the wiki users. -- [@houwe](https://github.com/houwe)
 [![Screenshot Candy](http://fahrrad-wiki.org/mediawiki/images/thumb/8/87/Screenshot_Candy.png/320px-Screenshot_Candy.png)](http://fahrrad-wiki.org/wiki/Datei:Screenshot_Candy.png)
 * [blackcrusade.pl] (http://blackcrusade.pl/) - very custom implementation of Candy used in web-base MMORPG game, polish language only (for now). The Roster list with avatars is on the left, and a message form on the bottom. Feel free to ask abount the customization. [Trandel](https://github.com/Trandel) [![Candy at blackcrusade.pl](http://blackcrusade.com/candy_in_use_s.jpg)](http://blackcrusade.com/candy_in_use.jpg)
