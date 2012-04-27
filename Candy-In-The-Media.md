@@ -6,6 +6,7 @@
 * [Reddit](http://www.reddit.com/r/javascript/comments/j8q8j/candy_mdash_a_javascriptbased_multiuser_chat/)
 * [Emerging Free Web Scripts to Watch for in 2012 (Hot Scripts)](http://www.hotscripts.com/blog/emerging-free-web-scripts-watch-2012/)
 * [Sky Tech Geek](http://skytechgeek.com/2011/09/5-free-open-source-chat-applications-for-developers/)
+* [Web Resource Source](http://www.webresourcesource.com/candy-jquery-multi-user-chat-plugin/)
 * [WebResourcesDepot](http://www.webresourcesdepot.com/javascript-powered-multi-user-chat-candy/)
 * [WebAppers](http://www.webappers.com/2011/08/05/highly-customizable-multi-user-chat-client-in-javascript/)
 * [decodering](http://decodering.com/post/8472157786/candy)
