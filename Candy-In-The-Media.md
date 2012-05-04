@@ -2,7 +2,7 @@
 * [Hacker News](http://news.ycombinator.com/item?id=2845368)
 * [Forrst](http://forrst.com/posts/Candy_a_JavaScript_based_multi_user_chat_clien-IKD)
 * [Ohloh](https://www.ohloh.net/p/candy)
-* [Delicious](http://www.delicious.com/url/a6fc8f8dfcc9b3cdd57a373784f2842b)
+* [Delicious](http://www.delicious.com/url/d931feed41921604d703bb0e4b0043cc) ([old](http://www.delicious.com/url/a6fc8f8dfcc9b3cdd57a373784f2842b))
 * [Reddit](http://www.reddit.com/r/javascript/comments/j8q8j/candy_mdash_a_javascriptbased_multiuser_chat/)
 * [Emerging Free Web Scripts to Watch for in 2012 (Hot Scripts)](http://www.hotscripts.com/blog/emerging-free-web-scripts-watch-2012/)
 * [Sky Tech Geek](http://skytechgeek.com/2011/09/5-free-open-source-chat-applications-for-developers/)
