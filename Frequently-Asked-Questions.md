@@ -6,7 +6,7 @@ Make sure that you autojoin at least one room. Either automatically via bookmark
 ## How can I debug Candy?
 First you need to pass `debug: true` to the core-options in Candy.init (see [Configuration](http://candy-chat.github.com/candy/#configuration)).
 
-Candy will now debug using `console.log` supported by all major browsers.
+Candy will now debug using `console.log()` supported by all major browsers.
 
 ### Installation Instructions for Browsers' Developer Tools
 * [Firebug for Firefox](https://addons.mozilla.org/de/firefox/addon/firebug/)
