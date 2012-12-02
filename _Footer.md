@@ -1,1 +1,1 @@
-Candy is a maintained by [Patrick Stadler](http://twitter.com/pstadler) & [Michael Weibel](http://twitter.com/weibelm)
+This project is maintained by [Patrick Stadler](http://twitter.com/pstadler) & [Michael Weibel](http://twitter.com/weibelm)
