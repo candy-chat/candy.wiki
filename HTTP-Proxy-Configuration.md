@@ -1,6 +1,6 @@
 # HTTP Proxy Configuration
 
-## Apache
+## Apache HTTPD
 
 	AddDefaultCharset UTF-8
 	Options +MultiViews
