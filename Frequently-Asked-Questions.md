@@ -16,7 +16,7 @@ Candy will now debug using `console.log()` supported by all major browsers.
 * [Opera Dragonfly](http://www.opera.com/dragonfly/)
 
 ## Please add feature X
-We don't want to add every single feature of XMPP or of other chat-software to Candy. Candy should stay small but extendable through our [plugins](https://github.com/candy-chat/candy-plugins).
+We don't want to add every single feature of XMPP or of other chat-software to Candy. Candy should stay small but extendable through [plugins](https://github.com/candy-chat/candy-plugins).
 
 If you want a new feature, please consider [contributing your own plugin](http://candy-chat.github.com/candy/#customization) or, if you're not a developer, add [a plugin request in the candy-plugins repository](http://github.com/candy-chat/candy-plugins/issues). Maybe someone will take care of it.
 
