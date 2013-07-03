@@ -4,6 +4,7 @@ ___Please let us know if, why, where and how you're using Candy. Feel free to ed
 * [Candy on node.js](https://github.com/pstadler/candy-node)
 * [Candy on Rack](https://github.com/pstadler/candy-rack)
 * [Openfire Plugin](http://code.google.com/p/openfire-candy/)
+* [Prosody Plugin](http://code.google.com/p/prosody-modules/wiki/mod_candy)
 * [Woltlab Burning Board](http://www.easy-coding.de/blog/der-easy-coding-chat-vorgestellt_7856.html)
 
 ## Sites using Candy
