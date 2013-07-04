@@ -1,5 +1,3 @@
-# HTTP Proxy Configuration
-
 ## Apache HTTPD
 
 	AddDefaultCharset UTF-8
