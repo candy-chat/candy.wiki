@@ -1,5 +1,3 @@
-# Installing a Jabber server
-
 ## Openfire
 Follow the instructions in the official [[Openfire installation guide|http://www.igniterealtime.org/builds/openfire/docs/latest/documentation/install-guide.html]].
 
