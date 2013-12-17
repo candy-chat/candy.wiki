@@ -46,5 +46,5 @@ First [[download Prosody|http://prosody.im/download]] and follow the [[installat
 ### Configuration
 To configure BOSH support take a look at Prosody's documentation for [[setting up BOSH|http://prosody.im/doc/setting_up_bosh]] which covers configuring Prosody and setting up a proxy (e.g. Apache, lighttpd or nginx) or CORS for cross-domain support.
 
-## Other Jabber servers
-There are [plenty of other Jabber servers](http://xmpp.org/xmpp-software/servers/) out there. Refer to their manual for more information.
+## Other XMPP servers
+There are [plenty of other XMPP servers](http://xmpp.org/xmpp-software/servers/) out there. Refer to their manual for more information.

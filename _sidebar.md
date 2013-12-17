@@ -1,7 +1,7 @@
 * [[Home]]
 * [[FAQ|Frequently-Asked-Questions]]
 * Guides
-  * [[Setup a Jabber Server|Installing-a-Jabber-server]]
+  * [[Setup a XMPP Server|Installing-a-XMPP-server]]
   * [[HTTP Proxy Configuration|HTTP-Proxy-Configuration]]
   * [[XMPP Pre-binding|XMPP-Prebind]]
 * About Candy
