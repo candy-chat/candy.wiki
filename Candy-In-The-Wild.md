@@ -12,8 +12,8 @@ ___Please let us know if, why, where and how you're using Candy. Feel free to ed
 ## Sites using Candy
 * [Specimen](https://specimen.me) is a highly secure chat and forum network using OTR + pre-shared keys. -- [@specimenme](https://twitter.com/specimenme)
 
-[![Screenshot](https://specimen.me/res/img/logo.png)]
-[![Screenshot](https://specimen.me/press/screenshots/chats.png)]
+[![Screenshot](https://specimen.me/res/img/logo.png)]()
+[![Screenshot](https://specimen.me/press/screenshots/chats.png)]()
 
 
 
