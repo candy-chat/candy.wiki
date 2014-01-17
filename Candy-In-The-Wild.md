@@ -10,7 +10,9 @@ ___Please let us know if, why, where and how you're using Candy. Feel free to ed
 * [XWiki Plugin](http://extensions.xwiki.org/xwiki/bin/view/Extension/XMPP+Chat+Application)
 
 ## Sites using Candy
-* [Eagull.net](http://www.eagull.net/) intends to provide an easy way to create and use public chatrooms. The site is currently under heavy development with Candy ([fork](https://github.com/dragonsblaze/candy)) at its core. -- [@dragonsblaze](https://github.com/dragonsblaze)
+* [Specimen](https://specimen.me) is a highly secure chat and forum network using OTR + pre-shared keys. -- [@specimenme](https://twitter.com/specimenme)
+
+* [Eagull.net](http://www.eagull.net/) intends to provide an easy way to create and use public chatrooms. The site is currently under heavy development with Candy ([fork](https://github.com/dragonsblaze/candy)) at its core. -- [dragonsblaze](https://github.com/dragonsblaze)
 
 [![Screenshot](https://lh5.googleusercontent.com/-Z1NRHpfISMc/Ts1WjGwj-BI/AAAAAAAAHbk/MKGxmR7HDUo/s480/eagull-screenshot.png)](http://s.eagull.net/firemoth)
 
