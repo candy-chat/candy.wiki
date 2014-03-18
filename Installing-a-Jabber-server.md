@@ -1,0 +1,1 @@
+Hi I want to jabber server as openfire setup as candy chat
