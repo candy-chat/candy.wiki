@@ -1,1 +1,1 @@
-This project is maintained by [Patrick Stadler](http://twitter.com/pstadler) & [Michael Weibel](http://twitter.com/weibelm)
+http://candy-chat.github.io/candy/
