@@ -8,8 +8,8 @@ Follow the instructions in the official [[Openfire installation guide|http://www
   2. Set settings like on the screenshot:
 ![Openfire HTTP Bind enabling](http://candy-chat.github.com/candy/public/wiki/screenshots/openfire-enable-http-bind.png)
 3. Create a MUC room: (in Admin panel) *Group Chat => Room Administration => Create new room*
-4. Enable plugin *Client Control* to support autojoin (*Plugins => Available Plugins*)
-  * Go to *Server => Client Management => Group Chat Bookmarks* and add a new bookmark for all Users with Auto-Join enabled.
+4. Enable plugin *Client Control* and *Bookmarks* to support autojoin (*Plugins => Available Plugins*)
+  * Go to *Server => Bookmarks* and add a new bookmark for all Users with Auto-Join enabled.
 
 #### Tips & Tricks
 
